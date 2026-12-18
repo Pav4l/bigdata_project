@@ -1,0 +1,29 @@
+{
+  "bucket": "pikcha-bucket",
+  "endpoint": "http://minio:9000",
+  "generated_at": "2026-12-18T16:01:33",
+  "objects_count": 4,
+  "total_size_bytes": 585647,
+  "objects": [
+    {
+      "key": "processed/events_csv/_SUCCESS",
+      "size_bytes": 0,
+      "last_modified": "2026-12-18T16:01:31.079000+00:00"
+    },
+    {
+      "key": "processed/events_csv/part-00000-c1a579c2-9bd9-4cdc-9805-068a53402dcf-c000.csv",
+      "size_bytes": 434948,
+      "last_modified": "2026-12-18T16:01:30.989000+00:00"
+    },
+    {
+      "key": "processed/events_parquet/_SUCCESS",
+      "size_bytes": 0,
+      "last_modified": "2026-12-18T16:01:28.842000+00:00"
+    },
+    {
+      "key": "processed/events_parquet/part-00000-bd2ccc6b-6cec-476d-be77-4a65bf2aefa8-c000.snappy.parquet",
+      "size_bytes": 150699,
+      "last_modified": "2026-12-18T16:01:28.617000+00:00"
+    }
+  ]
+}

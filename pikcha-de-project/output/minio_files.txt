@@ -1,0 +1,13 @@
+# MinIO bucket listing
+# Bucket:    pikcha-bucket
+# Endpoint:  http://minio:9000
+# Generated: 2026-12-18T16:01:33
+# Objects:   4
+# Total:     571.9KB (585647 bytes)
+#
+        SIZE  LAST_MODIFIED               KEY
+----------------------------------------------------------------------------------------------------
+        0.0B  2026-12-18T16:01:31.079000+00:00  s3://pikcha-bucket/processed/events_csv/_SUCCESS
+     424.8KB  2026-12-18T16:01:30.989000+00:00  s3://pikcha-bucket/processed/events_csv/part-00000-c1a579c2-9bd9-4cdc-9805-068a53402dcf-c000.csv
+        0.0B  2026-12-18T16:01:28.842000+00:00  s3://pikcha-bucket/processed/events_parquet/_SUCCESS
+     147.2KB  2026-12-18T16:01:28.617000+00:00  s3://pikcha-bucket/processed/events_parquet/part-00000-bd2ccc6b-6cec-476d-be77-4a65bf2aefa8-c000.snappy.parquet

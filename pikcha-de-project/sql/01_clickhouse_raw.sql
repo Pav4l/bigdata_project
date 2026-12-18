@@ -1,0 +1,35 @@
+CREATE DATABASE IF NOT EXISTS pikcha;
+
+CREATE TABLE IF NOT EXISTS pikcha.raw_events (
+    event_id String,
+    user_id UInt32,
+    session_id String,
+    request_id String,
+    event_time DateTime,
+    event_type String,
+    prompt_text String,
+    prompt_length UInt32,
+    negative_prompt String,
+    style String,
+    model_version String,
+    aspect_ratio String,
+    width UInt32,
+    height UInt32,
+    steps UInt32,
+    cfg_scale Float32,
+    seed UInt64,
+    status String,
+    error_code String,
+    generation_time_sec Nullable(Float32),
+    queue_time_sec Nullable(Float32),
+    tokens_spent UInt32,
+    plan_type String,
+    country String,
+    device_type String,
+    app_version String,
+    is_mobile UInt8,
+    referrer String,
+    image_size_bytes Nullable(UInt32),
+    payment_id Nullable(String)
+) ENGINE = MergeTree()
+ORDER BY (event_time, user_id, event_id);
